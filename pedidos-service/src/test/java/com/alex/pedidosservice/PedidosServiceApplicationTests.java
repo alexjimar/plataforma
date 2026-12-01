@@ -1,4 +1,4 @@
-package com.alex.pedidos_service;
+package com.alex.pedidosservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

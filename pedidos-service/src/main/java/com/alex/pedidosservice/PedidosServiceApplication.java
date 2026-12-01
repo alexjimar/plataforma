@@ -1,4 +1,4 @@
-package com.alex.pedidos_service;
+package com.alex.pedidosservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
