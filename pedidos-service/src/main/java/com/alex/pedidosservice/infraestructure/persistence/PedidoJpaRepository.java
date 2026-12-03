@@ -1,0 +1,8 @@
+package com.alex.pedidosservice.infraestructure.persistence;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.UUID;
+
+public interface PedidoJpaRepository extends JpaRepository<PedidoEntity, UUID> {
+}
